@@ -129,6 +129,14 @@ window.QUIZ = {
     },
     {
       type: "quiz",
+      text: "Vilket land röstade i augusti 2026 nej till att återuppta förhandlingarna om att gå med i EU?",
+      emoji: "🇪🇺",
+      options: ["Norge", "Schweiz", "Island", "Georgien"],
+      answer: 2, // Island
+      explanation: "Det var jämnt: ungefär 53 procent nej mot 47 procent ja.\nIsland ansökte redan 2009, men förhandlingarna har legat på is sedan 2013. 🧊",
+    },
+    {
+      type: "quiz",
       text: "Vad godkändes i Europa 2026 för personer som förlorat synen av åldersförändringar i gula fläcken?",
       emoji: "👁️",
       options: ["Genterapi som väcker döda synceller", "Stamceller som växer till en ny gula fläck", "Ett chip som opereras in i ögat", "Kontaktlinser med Netflix"],
@@ -164,6 +172,16 @@ window.QUIZ = {
     },
     {
       type: "quiz",
+      text: "Spelhajpen Activate öppnade i Mall of Scandinavia i november 2026, och Kriss & Mikaels hår är deras ansikte utåt. Vilket land kommer Activate ursprungligen från?",
+      emoji: "🕹️",
+      image: "assets/Activate.png",
+      options: ["Japan", "Kanada", "Sydkorea", "USA"],
+      answer: 1, // Kanada
+      explanation: "Ett par startade det första i Winnipeg 2019, och nu finns fler än 80 i 12 länder.\nI Mall of Scandinavia finns nio spelrum.",
+      time: 40,
+    },
+    {
+      type: "quiz",
       text: "Vilken film hade störst intäkter 2026?",
       emoji: "🎬",
       options: ["Avengers: Doomsday", "The Odyssey", "Spider-Man: Brand New Day", "Toy Story 5"],
@@ -187,6 +205,14 @@ window.QUIZ = {
       explanation:
         "Hon sa det i en intervju i mars 2026: ”I'm disappearing for a little bit.”\n" +
         "Men helt borta blir hon inte: 2027 hörs hon i Shrek 5. 🧅",
+    },
+    {
+      type: "quiz",
+      text: "LISAN AL-GAIB! Vad betyder det i Dune?",
+      emoji: "🏜️",
+      options: ["Han som rider på sandmaskar", "Rösten från den yttre världen", "Öknens rättmätige kejsare", "Zendayas pojkvän"],
+      answer: 1, // Rösten från den yttre världen
+      explanation: "Det är fremenfolkets namn på en frälsare som ska komma från en annan värld.\nDune: Part Three hade premiär den 18 december, samma dag som Avengers: Doomsday.",
     },
     {
       type: "slider",
