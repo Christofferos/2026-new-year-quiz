@@ -1,4 +1,4 @@
-# 🎆 Nyårsquiz 2026
+# 🎆 Nyårsquiz 2026 - Kriss
 
 A Kahoot-style party quiz. A big screen (TV/laptop) runs the game, and each team answers on a phone by scanning a QR code.
 It's plain HTML/JS with no build step and no server of its own, so it runs on **GitHub Pages**.
@@ -42,7 +42,7 @@ Set `place` to where the party is (used for the compass answer) and `intro` to c
 1. Go to <https://github.com/new>, name the repo e.g. `2026-new-year-quiz`, choose **Public**, and click **Create repository**.
 2. On the empty repo page, click **uploading an existing file**.
 3. Drag in **everything inside** the `2026-new-year-quiz` folder (`index.html`, `host.html`, `play.html`, and the `css`, `js` and `assets` folders), then click **Commit changes**.
-4. Go to **Settings → Pages**. Under *Build and deployment*, choose **Deploy from a branch**, branch **dev** (or **main** if you uploaded in the browser), folder **/ (root)**, then click **Save**.
+4. Go to **Settings → Pages**. Under _Build and deployment_, choose **Deploy from a branch**, branch **dev** (or **main** if you uploaded in the browser), folder **/ (root)**, then click **Save**.
 5. Wait 1–2 minutes and refresh. The address appears at the top: `https://<your-username>.github.io/2026-new-year-quiz/`
 
 ### Option B: with git from the terminal
